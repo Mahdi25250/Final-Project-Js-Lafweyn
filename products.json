@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "pancakes",
+    "price": "$10.5",
+    "image": "images/plate of pancakes.png"
+  },
+  {
+    "id": 2,
+    "name": "Protein ",
+    "price": "$15.99",
+    "image": "images/Protein Power Bowl.png"
+  },
+  {
+    "id": 3,
+    "name": "Shish kebab",
+    "price": "$13.5",
+    "image": "images/Shish kebab.png"
+  },
+  {
+    "id": 4,
+    "name": "Fried egg",
+    "price": "$12.59",
+    "image": "images/Croissant Fried egg.png"
+  },
+  {
+    "id": 5,
+    "name": "Rice & Chicken",
+    "price": "$19.99",
+    "image": "images/poulet-delicieux.png"
+  },
+  {
+    "id": 6,
+    "name": "Chum salmon ",
+    "price": "$7.99",
+    "image": "images/Chum salmon.png"
+  },
+  {
+    "id": 7,
+    "name": "Pasta Spaghetti",
+    "price": "$9.99",
+    "image": "images/Pasta Spaghetti.png"
+  },
+  {
+    "id": 8,
+    "name": "Chicken salad",
+    "price": "$16.99",
+    "image": "images/Chicken salad Macaroni.png"
+  },
+  {
+    "id": 9,
+    "name": "A roast chicken",
+    "price": "$19.99",
+    "image": "images/A roast chicken.png"
+  },
+  {
+    "id": 10,
+    "name": "Pizza",
+    "price": "$16.99",
+    "image": "images/Pizza.png"
+  },
+  {
+    "id": 11,
+    "name": "Double burger",
+    "price": "$20.99",
+    "image": "images/Double Cheeseburger.png"
+  },
+  {
+    "id": 12,
+    "name": "Roasted meats",
+    "price": "$13.99",
+    "image": "images/Roasted meats.png"
+  },
+  {
+    "id": 13,
+    "name": "Fizzy Drinks",
+    "price": "$3.99",
+    "image": "images/Fizzy Drinks.png"
+  },
+  {
+    "id": 14,
+    "name": "papaya juice",
+    "price": "$10.99",
+    "image": "images/papaya juice.png"
+  },
+  {
+    "id": 15,
+    "name": "Milkshake",
+    "price": "$12.99",
+    "image": "images/Milkshake.png"
+  },
+  {
+    "id": 16,
+    "name": "orange juice",
+    "price": "$11.99",
+    "image": "images/orange juice.png"
+  }
+]
